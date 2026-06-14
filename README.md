@@ -35,11 +35,14 @@ The API accepts an image as input, processes it using a trained CNN model, and r
 
 # 📂 Project Structure
 
-```text
 Image-Prediction-API/
 │
 ├── model/
 │   └── image_classifier.h5
+│
+├── screenshots/
+│   ├── api_docs.png
+│   └── prediction_result.png
 │
 ├── src/
 │   ├── train.py
@@ -48,9 +51,6 @@ Image-Prediction-API/
 ├── requirements.txt
 │
 └── README.md
-```
-
----
 
 # 🎯 Dataset
 
@@ -158,6 +158,16 @@ Example Response:
 ```
 
 ---
+
+## 📸 Screenshots
+
+### API Documentation
+
+![API Documentation](screenshots/api_docs.png)
+
+### Prediction Result
+
+![Prediction Result](screenshots/prediction_result.png)
 
 # 🔄 Workflow
 
