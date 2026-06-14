@@ -33,8 +33,9 @@ The API accepts an image as input, processes it using a trained CNN model, and r
 
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
+```text
 Image-Prediction-API/
 │
 ├── model/
@@ -51,6 +52,16 @@ Image-Prediction-API/
 ├── requirements.txt
 │
 └── README.md
+```
+
+### Folder Description
+
+- **model/** → Stores the trained CNN model.
+- **screenshots/** → Contains project screenshots used in the README.
+- **src/train.py** → Script used to train the image classification model.
+- **src/app.py** → FastAPI application for image prediction.
+- **requirements.txt** → List of project dependencies.
+- **README.md** → Project documentation.
 
 # 🎯 Dataset
 
